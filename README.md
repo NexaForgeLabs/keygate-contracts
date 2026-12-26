@@ -1,3 +1,5 @@
+> **Moved:** Keygate now lives in the monorepo at https://github.com/NexaForgeLabs/keygate — this repo is archived, full history preserved there.
+
 # keygate-contracts
 
 [![CI](https://github.com/TeethakingBuilds/keygate-contracts/actions/workflows/rust.yml/badge.svg)](https://github.com/TeethakingBuilds/keygate-contracts/actions/workflows/rust.yml)
